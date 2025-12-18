@@ -1,6 +1,6 @@
 # Bawang Merah Dashboard
 
-This Streamlit app displays the price for the 6 days before a selected date using the `bawang_merah_bappebti.csv` dataset.
+Use `bawang_merah_bappebti.csv` dataset.
 
 Prerequisites
 
